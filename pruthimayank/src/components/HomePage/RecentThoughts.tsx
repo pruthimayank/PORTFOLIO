@@ -69,7 +69,7 @@ export default function RecentThoughts() {
 
       <br /> <br />
       <p className="text-center -mt-5 pt-0">
-        Dev Diary → <Link href="/thoughts" className="text-white underline">Read</Link>
+        Dev Diary → <Link href="/thoughts" className="text-white hover:underline">Read</Link>
       </p>
     </section>
   );

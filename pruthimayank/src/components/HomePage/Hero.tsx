@@ -10,6 +10,7 @@ export default function Hero(){
                 Build modern web experiences with clean, scalable code. <br className="hidden md:block" />
                 Transform ideas into seamless digital solutions.
             </h1>
+            <h3 className="font-semibold">DUBAI <span className="text-white">🇦🇪</span> <span className="text-xl">|</span> DELHI <span className="text-white">🇮🇳</span></h3>
             <Link href="/connect" className="inline-flex items-center gap-2 border border-white text-white text-sm px-6 py-2 rounded-full">
                 Collaborate Today
                 <span className="transform -rotate-45 text-2xl inline-block">→</span>

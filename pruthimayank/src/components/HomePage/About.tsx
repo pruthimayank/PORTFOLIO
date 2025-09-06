@@ -5,10 +5,19 @@ export default function About() {
 
   return (
     <section className="pt-20 pb-5 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-        <div className="flex flex-col-reverse lg:flex-row items-center lg:items-start gap-10">
+        <div className="flex flex-col lg:flex-row items-center lg:items-start gap-8">
+
+            {/* Image */}
+            <div className="flex justify-center lg:justify-start">
+                <img
+                    src="https://cdn.cosmos.so/824b72d2-592b-4582-a481-b2c3541cdfde?format=jpeg"
+                    alt="About me"
+                    className="w-full max-w-lg lg:max-w-xl rounded-lg shadow-lg"
+                />
+            </div>
 
             {/* Text */}
-            <div className="flex-1 text-center lg:text-left space-y-4">
+            <div className="text-center lg:text-left space-y-4">
                 <h1 className="text-gray-400 text-4xl md:text-5xl font-semibold">
                     MEET
                 </h1>
@@ -37,15 +46,6 @@ export default function About() {
                     </span>
                     ))}
                 </div>
-            </div>
-
-            {/* Image */}
-            <div className="flex-1 flex justify-center md:justify-end">
-            <img
-                src="https://cdn.cosmos.so/824b72d2-592b-4582-a481-b2c3541cdfde?format=jpeg"
-                alt="About me"
-                className="w-full max-w-lg rounded-lg shadow-lg"
-            />
             </div>
         </div>
     </section>

@@ -12,7 +12,7 @@ export default function Work() {
 
   return (
     <section className="py-5 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-        <div className="text-center flex flex-col md:flex-row items-center md:items-end justify-between mb-2">
+        <div className="text-center flex flex-col-reverse md:flex-row items-center md:items-end justify-between mb-4">
             <h1 className="text-white text-5xl md:text-6xl">
                 WORK <br className="block md:hidden" /> <span className="text-gray-400 text-3xl md:text-4xl">I'm proud of</span>
             </h1>
@@ -45,8 +45,6 @@ export default function Work() {
             </div>
             ))}
         </div>
-
-        <p className="text-center -mt-5 pt-0"> Live Projects → <Link href="/projects" className="text-white underline">View</Link></p>
     </section>
   );
 }

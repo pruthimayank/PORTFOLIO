@@ -42,7 +42,7 @@ export default function ExpertiseGrid() {
         </div>
 
         <br />
-        <span> Expertise → <Link href="/expertise" className="text-white underline">Check Out</Link></span>
+        <span> Expertise → <Link href="/expertise" className="text-white hover:underline">Check Out</Link></span>
     </section>
   );
 }

@@ -87,7 +87,7 @@ export default function Navbar() {
       <div
         ref={menuRef}
         style={{ maxHeight: menuHeight }}
-        className="overflow-hidden transition-max-height duration-500 ease-in-out md:hidden bg-black text-white"
+        className="overflow-hidden transition-max-height duration-500 ease-in-out md:hidden bg-transparent backdrop-blur-md text-white rounded-b-lg"
       >
         <ul className="flex flex-col px-6 py-4 space-y-6">
           {links.map(({ href, label }) => (
@@ -99,7 +99,7 @@ export default function Navbar() {
                 }`}
                 onClick={() => setMenuOpen(false)}
               >
-                {label}
+                → {label}
               </Link>
             </li>
           ))}

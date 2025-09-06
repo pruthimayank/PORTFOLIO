@@ -1,7 +1,7 @@
 import Hero from '../components/HomePage/Hero'
 import ExpertiseGrid from '../components/HomePage/ExpertiseGrid'
 import About from '../components/HomePage/About'
-import RecentWorks from '@/components/HomePage/RecentWorks';
+import RecentThoughts from '@/components/HomePage/RecentThoughts';
 
 export default function HomePage() {
   return (
@@ -9,7 +9,7 @@ export default function HomePage() {
       <Hero />
       <ExpertiseGrid />
       <About />
-      <RecentWorks />
+      <RecentThoughts />
     </main>
   );
 }

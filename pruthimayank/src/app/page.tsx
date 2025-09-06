@@ -1,27 +1,23 @@
+import Link from "next/link";
 export default function HomePage() {
   return (
-    <section className="flex flex-col items-center justify-center text-center py-20">
-      <h1 className="text-5xl font-bold text-blue-600 mb-4">
-        Hi, I’m Mayank 👋
-      </h1>
-      <p className="text-lg text-gray-700 max-w-2xl">
-        I’m a web developer passionate about building modern, scalable, and
-        user-friendly applications. Welcome to my portfolio!
-      </p>
-      <div className="mt-6 flex gap-4">
-        <a
-          href="/projects"
-          className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-        >
-          View Projects
-        </a>
-        <a
-          href="/contact"
-          className="px-6 py-3 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 transition"
-        >
-          Contact Me
-        </a>
-      </div>
-    </section>
+    <main className="relative scroll-smooth text-gray-400">
+
+      <section className="text-center mt-20 py-20 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in h-100 space-y-4">
+        <h1 className="text-white text-7xl md:text-8xl font-semibold">
+          MAYANK PRUTHI
+        </h1>
+        <h1 className="font-semibold">
+          Build modern web experiences with clean, scalable code. <br className="hidden md:block" />
+          Transform ideas into seamless digital solutions.
+        </h1>
+        <Link href="/connect" className="inline-flex items-center gap-2 border border-white text-white text-sm px-6 py-2 rounded-full">
+          Collaborate Today
+          <span className="transform -rotate-45 text-2xl inline-block">→</span>
+        </Link>
+      </section>
+
+
+    </main>
   );
 }

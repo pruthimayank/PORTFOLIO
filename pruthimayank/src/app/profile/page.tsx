@@ -1,4 +1,4 @@
-export default function AboutPage() {
+export default function ProfilePage() {
   return (
     <section className="max-w-3xl mx-auto py-12">
       <h2 className="text-3xl font-bold text-blue-600 mb-6">About Me</h2>

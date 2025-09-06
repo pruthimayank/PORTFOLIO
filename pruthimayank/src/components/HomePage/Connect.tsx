@@ -14,9 +14,8 @@ export default function Connect() {
     `&add=${myEmail}` +
     "&location=Online";
 
-
   return (
-    <section className="px-6 md:px-12 py-8 bg-black text-white relative text-center">
+    <section className="px-6 md:px-12 py-8 bg-black text-white relative text-center transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
         <button className="mb-4 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">
             <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">
                 <span className="w-2 h-2 bg-white rounded-full"></span>

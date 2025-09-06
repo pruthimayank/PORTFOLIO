@@ -7,28 +7,32 @@ import {
   FaChartLine,
   FaPalette,
   FaCogs,
-  FaServer,
-  FaCheckCircle,
-  FaLock,
-  FaLaptopCode,
+  FaServer, FaRocket,
+  FaCheckCircle, FaBitcoin,
+  FaLock, FaRobot,
+  FaLaptopCode, FaShoppingCart,
 } from "react-icons/fa";
 
 type Service = {
   title: string;
   detail: string;
-  icon: JSX.Element;
+  // icon: JSX.Element;
 };
 
 export default function Work() {
   const services: Service[] = [
-    { title: "Web Development", detail: "Custom responsive web sites/apps", icon: <FaCode /> },
+    { title: "Web Development", detail: "Custom responsive websites/apps", icon: <FaCode /> },
     { title: "Dashboards", detail: "Admin panels, analytics, real-time data", icon: <FaChartLine /> },
     { title: "UI/UX Design", detail: "Interfaces, wireframes, prototyping", icon: <FaPalette /> },
     { title: "Tech Consulting", detail: "Architecture planning, stack selection", icon: <FaCogs /> },
     { title: "DevOps", detail: "CI/CD, cloud setup, performance tuning", icon: <FaServer /> },
     { title: "Software Testing & QA", detail: "Manual + automated testing, QA workflows", icon: <FaCheckCircle /> },
     { title: "Data Security", detail: "Secure coding, encryption, compliance checks", icon: <FaLock /> },
-    { title: "Freelance Development", detail: "Flexible, short-term, or on-demand support", icon: <FaLaptopCode /> },
+    { title: "Freelance Development", detail: "Flexible, short-term or on-demand support", icon: <FaLaptopCode /> },
+    { title: "E-commerce Solutions", detail: "Online store, payment integration, product management", icon: <FaShoppingCart /> },
+    { title: "AI & Automation", detail: "Machine learning, chatbots, workflow automation", icon: <FaRobot /> },
+    { title: "Crypto & Blockchain", detail: "Smart contracts, DApps, wallets", icon: <FaBitcoin /> },
+    { title: "Performance Optimization", detail: "Web/app tuning, SEO-friendly, scalable", icon: <FaRocket /> },
   ];
 
   // Refs & state for drag-to-scroll
@@ -88,7 +92,7 @@ export default function Work() {
       <style jsx>{`
         .animate-marquee {
           display: flex;
-          animation: marquee 5s linear infinite;
+          animation: marquee 10s linear infinite;
           animation-play-state: running;
         }
         .animate-marquee:hover {
@@ -99,7 +103,7 @@ export default function Work() {
             transform: translateX(0%);
           }
           100% {
-            transform: translateX(-50%);
+            transform: translateX(-100%);
           }
         }
       `}</style>

@@ -35,7 +35,7 @@ export default function RecentThoughts() {
   ];
 
   return (
-    <section className="py-5 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="py-10 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <h2 className="text-white text-3xl md:text-4xl font-semibold mb-4 flex items-center justify-start gap-4">
         <span>Recent Thoughts</span>
         <span className="mt-1 w-8 h-8 border-2 border-white rounded-full flex items-center justify-center cursor-default">
@@ -58,11 +58,13 @@ export default function RecentThoughts() {
 
             <br />
             
-            <Link href="/thoughts">
-              <span className="absolute bottom-3 right-3 transform -rotate-45 text-2xl inline-block text-white cursor-pointer hover:text-gray-400">
-                →
-              </span>
+            <Link
+              href="/thoughts"
+              className="absolute bottom-3 right-3 flex items-center gap-1 text-white cursor-pointer hover:text-gray-400"
+            >
+              <span>Read</span>
             </Link>
+
           </div>
         ))}
       </div>

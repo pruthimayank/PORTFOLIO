@@ -10,9 +10,10 @@ export default function About() {
             {/* Image */}
             <div className="flex justify-center lg:justify-start">
                 <img
-                    src="https://cdn.cosmos.so/824b72d2-592b-4582-a481-b2c3541cdfde?format=jpeg"
+                    src="https://cdn.cosmos.so/1bd6742e-a4d5-4478-8ca9-d3971304dd1e?format=jpeg"
+                    // src="https://cdn.cosmos.so/824b72d2-592b-4582-a481-b2c3541cdfde?format=jpeg"
                     alt="About me"
-                    className="w-full max-w-lg lg:max-w-xl rounded-lg shadow-lg"
+                    className="w-full max-w-lg lg:max-w-xl rounded-lg shadow-lg grayscale-50 hover:grayscale-0 transition duration-200"
                 />
             </div>
 

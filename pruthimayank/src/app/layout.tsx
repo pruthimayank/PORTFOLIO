@@ -19,7 +19,7 @@ export default function RootLayout({
     <html lang="en">
       <body className="min-h-screen bg-black text-gray-900">
         <Navbar />
-        <main className="container mx-auto px-6 py-10">{children}</main>
+        <main className="mx-auto px-6 py-10">{children}</main>
         <Footer />
         
         <CTA />

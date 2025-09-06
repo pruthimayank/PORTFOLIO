@@ -2,13 +2,32 @@
 
 :root {
   --primary: black;
+
+  /* Firefox scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: white transparent;
 }
 
 body {
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Hide scrollbar for all browsers */
+/* Default scrollbar (site-wide) */
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* Transparent trail */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: white;  /* White thumb */
+  border-radius: 9999px;    /* Fully rounded */
+}
+
+/* Keep the ability to hide when needed */
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -18,6 +37,7 @@ body {
   display: none;
 }
 
+/* Animations */
 @keyframes zoomIn {
   0% { transform: scale(0.9); opacity: 0; }
   100% { transform: scale(1); opacity: 1; }
@@ -25,5 +45,3 @@ body {
 .animate-zoom-in {
   animation: zoomIn 1s ease-out forwards;
 }
-
-

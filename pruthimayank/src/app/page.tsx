@@ -4,6 +4,7 @@ import About from '../components/HomePage/About'
 import Work from '@/components/HomePage/Work';
 import Services from '@/components/HomePage/Services';
 import RecentThoughts from '@/components/HomePage/RecentThoughts';
+import Connect from '@/components/HomePage/Connect';
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Work />
       <Services />
       <RecentThoughts />
+      <Connect />
     </main>
   );
 }

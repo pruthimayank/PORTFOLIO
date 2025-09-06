@@ -72,7 +72,7 @@ export default function Work() {
               className="flex-shrink-0 w-64 md:w-80 rounded-lg shadow-lg bg-black p-4 border border-gray-700 flex flex-col gap-3 select-none"
             >
               <div className="flex items-center gap-3">
-                <span className="text-2xl text-white">{item.icon}</span>
+                <span className="text-lg text-white">{item.icon}</span>
                 <h3 className="text-white font-semibold text-lg">{item.title}</h3>
               </div>
               <p className="text-gray-300 text-sm">{item.detail}</p>

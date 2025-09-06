@@ -1,23 +1,15 @@
-import Link from "next/link";
+import Hero from '../components/HomePage/Hero'
+import ExpertiseGrid from '../components/HomePage/ExpertiseGrid'
+import About from '../components/HomePage/About'
+import RecentWorks from '@/components/HomePage/RecentWorks';
+
 export default function HomePage() {
   return (
     <main className="relative scroll-smooth text-gray-400">
-
-      <section className="text-center mt-20 py-20 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in h-100 space-y-4">
-        <h1 className="text-white text-7xl md:text-8xl font-semibold">
-          MAYANK PRUTHI
-        </h1>
-        <h1 className="font-semibold">
-          Build modern web experiences with clean, scalable code. <br className="hidden md:block" />
-          Transform ideas into seamless digital solutions.
-        </h1>
-        <Link href="/connect" className="inline-flex items-center gap-2 border border-white text-white text-sm px-6 py-2 rounded-full">
-          Collaborate Today
-          <span className="transform -rotate-45 text-2xl inline-block">→</span>
-        </Link>
-      </section>
-
-
+      <Hero />
+      <ExpertiseGrid />
+      <About />
+      <RecentWorks />
     </main>
   );
 }

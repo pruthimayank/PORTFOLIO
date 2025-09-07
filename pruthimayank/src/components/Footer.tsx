@@ -13,7 +13,7 @@ export default function Footer() {
       <div className="text-center text-white text-2xl font-semibold">
         @pruthimayank
       </div>
-      <div className="text-center text-white mb-10">
+      <div className="text-center text-white mt-2 mb-10">
         <Link href="mailto:pruthimayank2003@gmail.com">
           pruthimayank2003@gmail.com
         </Link>

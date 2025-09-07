@@ -1,0 +1,26 @@
+[
+  {
+    "role": "Freelance Full-Stack Developer",
+    "company": "Self-Employed",
+    "period": "2022 – Present",
+    "description": "Built custom web apps, dashboards, and payment solutions for international clients.",
+    "tech": ["React", "Next.js", "Node.js", "AWS"],
+    "companyUrl": "https://yourportfolio.com"
+  },
+  {
+    "role": "Frontend Developer",
+    "company": "Tech Startup",
+    "period": "2021 – 2022",
+    "description": "Developed scalable React and Next.js applications with strong UI/UX focus.",
+    "tech": ["React", "Tailwind", "TypeScript"],
+    "companyUrl": "https://startup.com"
+  },
+  {
+    "role": "Intern Developer",
+    "company": "Software Agency",
+    "period": "2020 – 2021",
+    "description": "Worked on small projects, contributed to APIs, and gained real-world coding experience.",
+    "tech": ["Django", "Python", "REST APIs"],
+    "companyUrl": "https://agency.com"
+  }
+]

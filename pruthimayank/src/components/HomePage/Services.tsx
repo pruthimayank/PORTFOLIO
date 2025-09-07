@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, MouseEvent } from "react";
+import { useRef, useState, MouseEvent, JSX } from "react";
 import Link from "next/link";
 import {
   FaCode,
@@ -16,7 +16,7 @@ import {
 type Service = {
   title: string;
   detail: string;
-  // icon: JSX.Element;
+  icon: JSX.Element;
 };
 
 export default function Work() {
@@ -33,6 +33,7 @@ export default function Work() {
     { title: "AI & Automation", detail: "Machine learning, chatbots, workflow automation", icon: <FaRobot /> },
     { title: "Crypto & Blockchain", detail: "Smart contracts, DApps, wallets", icon: <FaBitcoin /> },
     { title: "Performance Optimization", detail: "Web/app tuning, SEO-friendly, scalable", icon: <FaRocket /> },
+    { title: "E-commerce Solutions", detail: "Online stores, payment gateways, and product management", icon: <FaShoppingCart /> }
   ];
 
   // Refs & state for drag-to-scroll
@@ -60,7 +61,7 @@ export default function Work() {
   };
 
   return (
-    <section className="px-6 md:px-10 -mt-5 select-none">
+    <section className="px-6 md:px-10 -mt-5 select-none transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <div
         ref={scrollRef}
         className="overflow-x-hidden relative cursor-grab active:cursor-grabbing select-none"

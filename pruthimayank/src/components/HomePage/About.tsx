@@ -1,8 +1,7 @@
 import Link from "next/link";
+import skills from "../../assets/json/skills.json";
 
 export default function About() {
-  const skills = ["Next.js", "React.js", "Tailwind CSS", "JavaScript", "TypeScript", "Node.js", "AWS", "Django", "Python", "REST APIs", "DBMS"];
-
   return (
     <section className="pt-20 pb-5 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
         <div className="flex flex-col lg:flex-row items-center lg:items-start gap-8">
@@ -11,9 +10,8 @@ export default function About() {
             <div className="flex justify-center lg:justify-start">
                 <img
                     src="https://cdn.cosmos.so/1bd6742e-a4d5-4478-8ca9-d3971304dd1e?format=jpeg"
-                    // src="https://cdn.cosmos.so/824b72d2-592b-4582-a481-b2c3541cdfde?format=jpeg"
-                    alt="About me"
-                    className="w-full max-w-lg lg:max-w-xl rounded-lg shadow-lg grayscale-50 hover:grayscale-0 transition duration-200"
+                    alt="Mayank"
+                    className="w-full max-w-lg md:max-w-xl rounded-lg shadow-lg grayscale-50 hover:grayscale-0 transition duration-200"
                 />
             </div>
 

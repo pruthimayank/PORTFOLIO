@@ -1,7 +1,17 @@
+import About from '../../components/HomePage/About'
+import Services from '../../components/HomePage/Services'
+import Experience from '../../components/ProfilePage/Experience'
+
 export default function ProfilePage() {
   return (
-    <section className="text-center text-white mt-20 py-20 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in h-100 space-y-4">
-      about
-    </section>
+    <main className="relative scroll-smooth text-gray-400">
+        <section className='-mt-5'>
+          <About />
+        </section>
+        <section className='mt-8'>
+          <Services />
+        </section>
+        <Experience />
+      </main>
   );
 }

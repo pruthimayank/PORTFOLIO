@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Alex P.",
+    "role": "Project Manager",
+    "company": "Tech Startup",
+    "message": "The collaboration was smooth and efficient—delivered a sleek, high-performing web app that impressed everyone.",
+    "photo": "https://randomuser.me/api/portraits/men/32.jpg"
+  },
+  {
+    "name": "Sam R.",
+    "role": "CTO",
+    "company": "Software Agency",
+    "message": "Attention to detail and problem-solving skills were top-notch. The project outcomes exceeded our expectations.",
+    "photo": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "name": "Jordan L.",
+    "role": "CEO",
+    "company": "Freelance Project",
+    "message": "Delivered exactly what was promised—ideas transformed into a polished, user-friendly application.",
+    "photo": "https://randomuser.me/api/portraits/men/30.jpg"
+  },
+  {
+    "name": "Taylor K.",
+    "role": "Lead Developer",
+    "company": "FinTech Startup",
+    "message": "Professional, responsive, and creative. The solution fit perfectly with our product vision.",
+    "photo": "https://randomuser.me/api/portraits/men/45.jpg"
+  },
+  {
+    "name": "Morgan S.",
+    "role": "Product Owner",
+    "company": "E-commerce Platform",
+    "message": "The workflow was seamless and the end product was intuitive and reliable. Highly recommend.",
+    "photo": "https://randomuser.me/api/portraits/women/24.jpg"
+  },
+  {
+    "name": "Casey W.",
+    "role": "Team Lead",
+    "company": "Marketing Agency",
+    "message": "Innovative solutions, fast implementation, and excellent communication throughout the project.",
+    "photo": "https://randomuser.me/api/portraits/men/38.jpg"
+  }
+]

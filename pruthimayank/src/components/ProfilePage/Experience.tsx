@@ -13,13 +13,16 @@ type Experience = {
 
 export default function ExperienceSection() {
   return (
-    <section className="px-4 md:px-10 py-8 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-      <button className="my-4 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">
-        <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">
-          <span className="w-2 h-2 bg-white rounded-full"></span>
-        </span>
-        Experience
-      </button>
+    <section className="px-4 md:px-10 py-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+
+      <div className="text-center md:text-left">
+        <button className="my-4 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">
+          <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">
+            <span className="w-2 h-2 bg-white rounded-full"></span>
+          </span>
+          Experience
+        </button>
+      </div>
 
       <div className="relative ml-2 md:border-l-2 md:border-gray-700">
         {experience.map((item: Experience, index: number) => (

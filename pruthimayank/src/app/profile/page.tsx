@@ -1,6 +1,7 @@
 import About from '../../components/HomePage/About'
 import Services from '../../components/HomePage/Services'
 import Experience from '../../components/ProfilePage/Experience'
+import Testimonials from '../../components/ProfilePage/Testimonials'
 
 export default function ProfilePage() {
   return (
@@ -12,6 +13,7 @@ export default function ProfilePage() {
           <Services />
         </section>
         <Experience />
+        <Testimonials />
       </main>
   );
 }

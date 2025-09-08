@@ -2,6 +2,7 @@
   "Next.js",
   "React.js",
   "Tailwind CSS",
+  "Bootstrap",
   "JavaScript",
   "TypeScript",
   "Node.js",
@@ -9,5 +10,10 @@
   "Django",
   "Python",
   "REST APIs",
-  "DBMS"
+  "DBMS",
+  "pm2",
+  "nginx",
+  "gunicorn",
+  "figma",
+  "UI / UX"
 ]

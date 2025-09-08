@@ -1,7 +1,9 @@
+import Thoughts from '@/components/ThoughtsPage/Thoughts'
+
 export default function ThoughtsPage() {
   return (
-    <section className="text-center text-white mt-20 py-20 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in h-100 space-y-4">
-      Thoughts / blogs
-    </section>
+    <main className="relative scroll-smooth text-gray-400">
+      <Thoughts />
+    </main>
   );
 }

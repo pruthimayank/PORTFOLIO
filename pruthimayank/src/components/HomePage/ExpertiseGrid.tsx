@@ -23,16 +23,16 @@ export default function ExpertiseGrid() {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {splitIntoColumns(images, 4).map((col, colIndex) => (
                 <div
-                key={colIndex}
-                className="flex flex-col justify-end gap-4"
+                  key={colIndex}
+                  className="flex flex-col justify-end gap-4"
                 >
                 {col.map((src, i) => (
                     <Link key={i} href="/expertise">
                       <img
-                      key={i}
-                      src={src}
-                      alt={`Expertise ${i + 1}`}
-                      className="w-full rounded-lg shadow-md filter grayscale-90 hover:grayscale-0 hover:cursor-pointer transform hover:scale-105 transition duration-300 ease-in-out"
+                        key={i}
+                        src={src}
+                        alt={`Expertise ${i + 1}`}
+                        className="w-full rounded-lg shadow-md filter grayscale-90 hover:grayscale-0 hover:cursor-pointer transform hover:scale-105 transition duration-300 ease-in-out"
                       />
                     </Link>
                 ))}

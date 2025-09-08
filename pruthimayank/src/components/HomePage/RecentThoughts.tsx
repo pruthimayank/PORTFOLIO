@@ -1,39 +1,7 @@
 import Link from "next/link";
+import thoughts from "@/assets/json/thoughts.json";
 
 export default function RecentThoughts() {
-  const thoughts = [
-    {
-      date: "Aug 10, 2025",
-      title: "Building Modern Web Experiences",
-      content: "Exploring the latest trends in web development, from interactive UIs to performance optimizations."
-    },
-    {
-      date: "Jul 22, 2025",
-      title: "React & Next.js Tips",
-      content: "Tips and tricks for building scalable and maintainable React & Next.js applications."
-    },
-    {
-      date: "Jun 15, 2025",
-      title: "Tailwind CSS Tricks",
-      content: "Learn how to style efficiently using Tailwind CSS with practical examples."
-    },
-    {
-      date: "May 30, 2025",
-      title: "Optimizing Web Performance",
-      content: "Best practices to make your web applications faster and more responsive."
-    },
-    {
-      date: "Apr 12, 2025",
-      title: "Deploying Next.js Apps",
-      content: "Step-by-step guide to deploying Next.js applications smoothly to production."
-    },
-    {
-      date: "Mar 28, 2025",
-      title: "Writing Clean JavaScript",
-      content: "Tips for writing readable, maintainable, and bug-free JavaScript code."
-    },
-  ];
-
   return (
     <section className="py-10 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <h2 className="text-white text-3xl md:text-4xl font-semibold mb-4 flex items-center justify-start gap-4">
@@ -52,7 +20,10 @@ export default function RecentThoughts() {
             className="relative text-white flex-shrink-0 w-64 md:w-80 rounded-lg shadow-lg bg-transparent border border-gray-700 p-4"
           >
             <h3 className="text-lg font-semibold cursor-pointer">{item.title}</h3>
-            <small className="text-gray-400">{item.date}</small>
+            <div className="flex justify-between">
+              <small className="text-gray-400">{item.category}</small>
+              <small className="text-gray-400">{item.date}</small>
+            </div>
             <hr className="border-gray-700 my-2" />
             <p className="text-sm text-gray-200">{item.content}</p>
 

@@ -4,62 +4,62 @@
     "title": "Travel Agency Website",
     "description": "A modern website for travel bookings, destinations, and packages with payment integration.",
     "languages": ["Next.js", "React", "Node.js", "Tailwind", "Stripe API"],
-    "github": "https://github.com/username/travel-agency-website"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.dribbble.com/userupload/8890998/file/original-66c7797ef86820b43a43853f085ce5d2.png?resize=1504x1128&vertical=center",
     "title": "P2P Payment App",
     "description": "Peer-to-peer payment platform allowing instant bank-to-bank transfers.",
     "languages": ["React", "Django", "REST APIs", "Tailwind", "PostgreSQL"],
-    "github": "https://github.com/username/p2p-payment-app"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.dribbble.com/userupload/44607845/file/209cff0011832c7e072e16bcf590e074.png?resize=1504x1074&vertical=center",
     "title": "Physiotherapy Clinic Portal",
     "description": "A clean and modern website for a physiotherapy clinic with service information and appointment booking functionality.",
     "languages": ["React", "Next.js", "Node.js", "MongoDB", "Tailwind"],
-    "github": "https://github.com/username/physiotherapy-clinic-portal"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.dribbble.com/userupload/41569659/file/original-d50437c32aa1c15db9253bd0e07ad79e.png?resize=1024x769&vertical=center",
     "title": "Attendance Management System",
     "description": "Web app to manage student attendance with reports, notifications, and analytics.",
     "languages": ["Django", "React", "PostgreSQL", "Tailwind"],
-    "github": "https://github.com/username/attendance-management-system"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.cosmos.so/0d9be486-c82a-4a9c-a6af-8117ef02a02c?format=jpeg",
     "title": "Custom Analytics Dashboard",
     "description": "Interactive dashboard for business metrics, user analytics, and reporting.",
     "languages": ["React", "Next.js", "Chart.js", "Tailwind", "Node.js"],
-    "github": "https://github.com/username/custom-analytics-dashboard"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.dribbble.com/userupload/16722959/file/original-60383ee579f3b4e31553f53744f5e376.jpg?resize=1024x768&vertical=center",
     "title": "Global Payments Dashboard",
     "description": "A real-time dashboard for tracking multi-currency transactions and analytics.",
     "languages": ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"],
-    "github": "https://github.com/username/global-payments-dashboard"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.cosmos.so/b97fc732-ff25-451f-b2ac-9d183f406854?format=jpeg",
     "title": "Freelance Portfolio Website",
     "description": "A personal portfolio showcasing projects, skills, and client testimonials.",
     "languages": ["React", "Next.js", "Tailwind", "TypeScript"],
-    "github": "https://github.com/username/freelance-portfolio-website"
+    "github": "https://github.com/pruthimayank/"
   },  
   {
     "src": "https://cdn.cosmos.so/00dea55c-62dd-4619-8c3b-3cc51ad63ba8?format=jpeg",
     "title": "Crypto Wallet Tracker",
     "description": "Manage multiple cryptocurrency wallets and visualize holdings across currencies.",
     "languages": ["React", "Next.js", "Web3.js", "Tailwind", "Node.js"],
-    "github": "https://github.com/username/crypto-wallet-tracker"
+    "github": "https://github.com/pruthimayank/"
   },
   {
     "src": "https://cdn.dribbble.com/userupload/18176144/file/original-6046a2a0d71814558908f2fdc38d6ff5.jpg?resize=1504x1128&vertical=center",
     "title": "GistPDF - PDF Summarizer",
     "description": "Upload PDFs and get AI-generated summaries of the content in seconds, highlighting key points and insights.",
     "languages": ["React", "Next.js", "Tailwind", "Node.js", "OpenAI API"],
-    "github": "https://github.com/username/gistpdf-pdf-summarizer"
+    "github": "https://github.com/pruthimayank/"
   }
 ]

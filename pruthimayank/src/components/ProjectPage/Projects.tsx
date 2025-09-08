@@ -55,7 +55,7 @@ export default function Projects() {
               <Link
                 href={project.github}
                 target="_blank"
-                className="inline-flex items-center gap-1 text-white hover:text-gray-400 font-medium transition-colors py-1 px-4 border border-gray-700 rounded-tl-lg"
+                className="inline-flex items-center gap-1 text-white hover:bg-gray-900 transition py-1 px-4 border border-gray-700 rounded-tl-lg"
               >
                 Github
               </Link>

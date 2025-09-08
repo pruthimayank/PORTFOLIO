@@ -56,7 +56,7 @@ export default function Thoughts() {
           <Link
             href={featuredThought.link}
             target="_blank"
-            className="inline-block border border-gray-600 text-gray-300 text-sm px-5 py-2 rounded-full hover:bg-white hover:text-black transition"
+            className="inline-block border border-gray-600 text-gray-300 text-sm px-5 py-2 rounded-full hover:bg-gray-900 transition"
           >
             Read →
           </Link>
@@ -81,7 +81,7 @@ export default function Thoughts() {
           return (
             <article
               key={i}
-              className={`my-2 md:my-0 bg-black/40 border border-gray-800 shadow-sm p-6 rounded-lg flex flex-col justify-between hover:scale-[1.01] transition ${size}`}
+              className={`my-2 md:my-0 bg-black/40 border border-gray-800 shadow-sm p-6 rounded-lg flex flex-col justify-between transition ${size}`}
             >
               <div>
                 <h3 className="text-lg md:text-xl font-semibold mb-2 text-white">
@@ -99,7 +99,7 @@ export default function Thoughts() {
                 <Link
                   href={thought.link}
                   target="_blank"
-                  className="inline-block border border-gray-600 text-gray-300 text-sm px-4 py-2 rounded-full hover:bg-white hover:text-black transition self-start"
+                  className="inline-block border border-gray-600 text-gray-300 text-sm px-4 py-2 rounded-full hover:bg-gray-900 transition self-start"
                 >
                   Read →
                 </Link>
@@ -112,7 +112,7 @@ export default function Thoughts() {
         {emptyCards.map((_, i) => (
           <article
             key={i}
-            className={`my-2 md:my-0 bg-black/40 border border-gray-800 shadow-sm p-6 rounded-lg flex flex-col justify-between hover:scale-[1.01] transition col-span-1`}
+            className={`my-2 md:my-0 bg-black/40 border border-gray-800 shadow-sm p-6 rounded-lg flex flex-col justify-between transition col-span-1`}
           >
             <div>
               <h3 className="text-lg md:text-xl font-semibold mb-2 text-white">
@@ -130,7 +130,7 @@ export default function Thoughts() {
               <Link
                 href="/thoughts"
                 target="_blank"
-                className="inline-block border border-gray-600 text-gray-300 text-sm px-4 py-2 rounded-full hover:bg-white hover:text-black transition self-start"
+                className="inline-block border border-gray-600 text-gray-300 text-sm px-4 py-2 rounded-full hover:bg-gray-900 transition self-start"
               >
                 Read →
               </Link>

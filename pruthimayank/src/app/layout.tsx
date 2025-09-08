@@ -1,8 +1,8 @@
-import "../styles/globals.css";
+import "@/styles/globals.css";
 
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import CTA from "../components/CTA";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import CTA from "@/components/CTA";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {

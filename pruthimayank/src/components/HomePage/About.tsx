@@ -1,5 +1,5 @@
 import Link from "next/link";
-import skills from "../../assets/json/skills.json";
+import skills from "@/assets/json/skills.json";
 
 export default function About() {
   return (

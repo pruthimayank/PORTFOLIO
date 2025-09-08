@@ -27,8 +27,6 @@ export default function TestimonialsSection() {
         <div className="flex space-x-4 overflow-x-scroll overflow-y-hidden scrollbar-hide pt-2">
             {testimonials.map((item: Testimonial, index: number) => (
                 <div key={index} className="relative text-white flex-shrink-0 w-64 md:w-80 rounded-lg bg-black/40 border border-gray-700 p-5 flex flex-col justify-between">
-                    <p className="text-gray-300 text-sm mb-4">&quot;{item.message}&quot;</p>
-
                     <div className="flex items-center gap-3 mt-auto">
                         {item.photo && (
                             <img
@@ -44,6 +42,7 @@ export default function TestimonialsSection() {
                             </p>
                         </div>
                     </div>
+                    <p className="text-gray-300 text-sm my-4">&quot;{item.message}&quot;</p>
                 </div>
             ))}
         </div>

@@ -20,7 +20,7 @@ export default function Footer() {
       </div>
 
       {/* Social Icons Row */}
-      <div className="flex flex-col sm:flex-row items-center justify-center gap-8 sm:gap-16 mb-10">
+      <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-16 mb-10">
         <Link
           href={linkedinURL}
           target="_blank"

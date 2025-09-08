@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import projects from "@/assets/json/projects.json";
 
 export default function Projects() {
@@ -23,13 +24,13 @@ export default function Projects() {
         {projects.map((project, index) => (
           <div
             key={index}
-            className="break-inside-avoid bg-black/40 border border-gray-700 rounded-xl overflow-hidden mb-6 hover:scale-105 transform transition-all duration-300"
+            className="break-inside-avoid bg-black/40 border border-gray-700 rounded-xl overflow-hidden mb-6"
           >
             {/* Image */}
             <img
               src={project.src}
               alt={project.title}
-              className="w-full object-cover grayscale-90 hover:grayscale-10"
+              className="w-full object-cover grayscale-90 hover:grayscale-10 hover:scale-110 transform transition-all duration-300"
             />
 
             {/* Content */}
@@ -49,6 +50,16 @@ export default function Projects() {
                 </div>
               )}
             </div>
+
+            <p className="text-end">
+              <Link
+                href={project.github}
+                target="_blank"
+                className="inline-flex items-center gap-1 text-white hover:text-gray-400 font-medium transition-colors py-1 px-4 border border-gray-700 rounded-tl-lg"
+              >
+                Github
+              </Link>
+            </p>
           </div>
         ))}
       </div>

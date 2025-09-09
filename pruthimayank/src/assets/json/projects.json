@@ -21,7 +21,7 @@
     "github": "https://github.com/pruthimayank/"
   },
   {
-    "src": "/projectsImg/lms.webp",
+    "src": "/projectsImg/lms.png",
     "title": "Attendance Management System",
     "description": "Web app to manage student attendance with reports, notifications, and analytics.",
     "languages": ["Django", "React", "PostgreSQL", "Tailwind"],
@@ -35,7 +35,7 @@
     "github": "https://github.com/pruthimayank/"
   },
   {
-    "src": "/projectsImg/dashboard2.webp",
+    "src": "/projectsImg/dashboard2.png",
     "title": "Global Payments Dashboard",
     "description": "A real-time dashboard for tracking multi-currency transactions and analytics.",
     "languages": ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"],

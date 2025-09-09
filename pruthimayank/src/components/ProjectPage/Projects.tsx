@@ -31,6 +31,7 @@ export default function Projects() {
             <Image
               src={project.src}
               alt={project.title}
+              priority
               width={200}
               height={200}
               className="w-full object-cover grayscale hover:grayscale-0 hover:scale-110 transform transition-all duration-300 rounded-xl"

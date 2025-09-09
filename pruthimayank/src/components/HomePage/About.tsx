@@ -13,6 +13,7 @@ export default function About() {
             alt="Mayank"
             width={400}
             height={500}
+            priority
             className="w-full h-full object-cover max-h-[400px] lg:max-h-[500px] rounded-lg shadow-lg grayscale-50 hover:grayscale-0 transition duration-200"
           />
         </div>

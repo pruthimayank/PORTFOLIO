@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Web Development",
+    "detail": "Custom responsive websites/apps",
+    "icon": "FaCode"
+  },
+  {
+    "title": "Dashboards",
+    "detail": "Admin panels, analytics, real-time data",
+    "icon": "FaChartLine"
+  },
+  {
+    "title": "UI/UX Design",
+    "detail": "Interfaces, wireframes, prototyping",
+    "icon": "FaPalette"
+  },
+  {
+    "title": "Tech Consulting",
+    "detail": "Architecture planning, stack selection",
+    "icon": "FaCogs"
+  },
+  {
+    "title": "DevOps",
+    "detail": "CI/CD, cloud setup, performance tuning",
+    "icon": "FaServer"
+  },
+  {
+    "title": "Software Testing & QA",
+    "detail": "Manual + automated testing, QA workflows",
+    "icon": "FaCheckCircle"
+  },
+  {
+    "title": "Data Security",
+    "detail": "Secure coding, encryption, compliance checks",
+    "icon": "FaLock"
+  },
+  {
+    "title": "Freelance Development",
+    "detail": "Flexible, short-term or on-demand support",
+    "icon": "FaLaptopCode"
+  },
+  {
+    "title": "E-commerce Solutions",
+    "detail": "Online store, payment integration, product management",
+    "icon": "FaShoppingCart"
+  },
+  {
+    "title": "AI & Automation",
+    "detail": "Machine learning, chatbots, workflow automation",
+    "icon": "FaRobot"
+  },
+  {
+    "title": "Crypto & Blockchain",
+    "detail": "Smart contracts, DApps, wallets",
+    "icon": "FaBitcoin"
+  },
+  {
+    "title": "Performance Optimization",
+    "detail": "Web/app tuning, SEO-friendly, scalable",
+    "icon": "FaRocket"
+  }
+]

@@ -9,7 +9,7 @@ export default function Projects() {
     <section className="text-center text-white py-10 px-2 md:px-8 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <div className="text-center flex flex-col-reverse md:flex-row items-center md:items-end justify-between mb-4">
         <h1 className="text-white text-5xl md:text-6xl">
-            WORK <br className="block md:hidden" /> <span className="text-gray-400 text-3xl md:text-4xl">I'm proud of</span>
+            WORK <br className="block md:hidden" /> <span className="text-gray-400 text-3xl md:text-4xl">I&apos;m proud of</span>
         </h1>
 
         <button className="my-4 md:my-0 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">

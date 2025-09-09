@@ -90,12 +90,12 @@ export default function Connect() {
       {/* Subheading */}
       <p className="text-gray-500 mb-8 text-3xl md:text-4xl mx-auto">
         Have a project in mind? <br />
-        Let’s bring it to life, together. <br />
+        Let&apos;s bring it to life, together. <br />
       </p>
 
       {/* Small Note */}
       <p className="text-gray-400 mb-8 mx-auto">
-        Reach out anytime — I usually reply within a day.
+        Reach out anytime, I usually reply within a day.
       </p>
 
       {/* Buttons */}

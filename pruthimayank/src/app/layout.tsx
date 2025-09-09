@@ -7,7 +7,22 @@ import CTA from "@/components/CTA";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Mayank Pruthi",
-  description: "Personal portfolio built with Next.js & Tailwind CSS",
+  description:
+    "I build ideas into products, crafting responsive and high-performance web applications. Passionate about turning concepts into fully functional solutions, with a focus on clean design, intuitive user experiences, and impactful results.",
+  keywords: [
+    "Mayank Pruthi", "NextJS", "RaactJS", "Full Stack Developer", "UI/UX",
+    "Web Developer", "Web Design", "Frontend Developer", "Portfolio", "Web Applications",
+  ],
+  authors: [{ name: "Mayank Pruthi" }],
+  creator: "Mayank Pruthi",
+  openGraph: {
+    title: "Mayank Pruthi",
+    description:
+      "Explore projects, experience, and insights of Mayank Pruthi, building web applications that combine clean design, user-focused experiences, and practical solutions.",
+    url: "https://pruthimayank.vercel.app/",
+    siteName: "Mayank Pruthi",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -17,6 +32,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="icon" href="/aboutImg/favicon.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png" />
+      </head>
       <body className="min-h-screen bg-black text-gray-900">
         <Navbar />
         <main className="mx-auto px-6 py-10">{children}</main>

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import projects from "@/assets/json/projects.json";
 
 export default function Projects() {
@@ -27,10 +28,12 @@ export default function Projects() {
             className="break-inside-avoid bg-black/40 border border-gray-700 rounded-xl overflow-hidden mb-6"
           >
             {/* Image */}
-            <img
+            <Image
               src={project.src}
               alt={project.title}
-              className="w-full object-cover grayscale-90 hover:grayscale-10 hover:scale-110 transform transition-all duration-300"
+              width={200}
+              height={200}
+              className="w-full object-cover grayscale hover:grayscale-0 hover:scale-110 transform transition-all duration-300 rounded-xl"
             />
 
             {/* Content */}

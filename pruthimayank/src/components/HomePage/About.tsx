@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import skills from "@/assets/json/skills.json";
 
@@ -7,9 +8,11 @@ export default function About() {
       <div className="flex flex-col lg:flex-row items-stretch gap-8">
         {/* Image */}
         <div className="flex-1 flex justify-center lg:justify-start">
-          <img
-            src="https://cdn.cosmos.so/1bd6742e-a4d5-4478-8ca9-d3971304dd1e?format=jpeg"
+          <Image
+            src="/aboutImg/mayank.jpeg"
             alt="Mayank"
+            width={400}
+            height={500}
             className="w-full h-full object-cover max-h-[400px] lg:max-h-[500px] rounded-lg shadow-lg grayscale-50 hover:grayscale-0 transition duration-200"
           />
         </div>

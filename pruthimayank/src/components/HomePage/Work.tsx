@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import projects from "@/assets/json/projects.json";
 
@@ -24,9 +25,11 @@ export default function Work() {
                 className="text-white flex-shrink-0 w-64 md:w-80 h-64 rounded-lg shadow-lg"
             >
                 <Link key={i} href='/projects'>
-                    <img
+                    <Image
                         src={item.src}
                         alt={item.title}
+                        width={200}
+                        height={200}
                         className="w-full h-2/3 object-cover rounded-t-lg grayscale-90 hover:grayscale-0 hover:scale-105 transform transition duration-300 cursor-pointer"
                     />
                 </Link>

@@ -26,7 +26,6 @@ export default function Connect() {
   const [userInfo, setUserInfo] = useState<{
     name?: string;
     bio?: string;
-    avatar?: string;
   }>({});
 
   useEffect(() => {
@@ -57,7 +56,6 @@ export default function Connect() {
         const newUserInfo = {
           name: data.name,
           bio: data.bio,
-          avatar: data.avatar_url,
         };
 
         setStats(newStats);
@@ -130,13 +128,7 @@ export default function Connect() {
       {/* GitHub Stats */}
       {stats.public_repos !== undefined && (
         <div className="my-8 cursor-default flex flex-col items-center text-center transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-          {userInfo.avatar && (
-            <img
-              src={userInfo.avatar}
-              alt={username}
-              className="w-20 h-20 rounded-full mb-2"
-            />
-          )}
+          <FaGithub className="text-2xl" />
           {userInfo.name && (
             <Link
               href={githubProfile}

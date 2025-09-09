@@ -4,83 +4,83 @@
     "title": "Building Modern Web Experiences",
     "category": "Web Trends",
     "content": "A deep dive into the latest shifts in modern web development—from immersive UIs to lightning-fast performance techniques that define the web of tomorrow.",
-    "link": "https://medium.com/@pruthimayank/building-modern-web-experiences-123abc"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Jul 22, 2025",
     "title": "React & Next.js Tips",
     "category": "Guides",
     "content": "Battle-tested practices and hidden tricks to help developers ship React & Next.js apps that are both scalable and maintainable.",
-    "link": "https://medium.com/@pruthimayank/react-nextjs-tips-456def"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Jun 15, 2025",
     "title": "Tailwind CSS Tricks",
     "category": "Design & UI",
     "content": "Tailwind CSS supercharges styling—here are practical techniques and creative patterns to make your designs efficient and beautiful.",
-    "link": "https://medium.com/@pruthimayank/tailwind-css-tricks-789ghi"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "May 30, 2025",
     "title": "Optimizing Web Performance",
     "category": "Performance",
     "content": "From lazy loading and caching strategies to advanced audits, learn the steps that ensure your web apps stay blazingly fast.",
-    "link": "https://medium.com/@pruthimayank/optimizing-web-performance-101jkl"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Apr 12, 2025",
     "title": "Deploying Next.js Apps",
     "category": "DevOps",
     "content": "A step-by-step walkthrough of deploying Next.js projects with zero downtime—covering Vercel, Docker, and edge deployment strategies.",
-    "link": "https://medium.com/@pruthimayank/deploying-nextjs-apps-202mno"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Mar 28, 2025",
     "title": "Writing Clean JavaScript",
     "category": "Best Practices",
     "content": "Code clarity matters. This article breaks down techniques for writing readable, maintainable, and bug-resistant JavaScript.",
-    "link": "https://medium.com/@pruthimayank/writing-clean-javascript-303pqr"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Mar 10, 2025",
     "title": "Understanding TypeScript",
     "category": "Guides",
     "content": "TypeScript adds strong typing to JavaScript. Learn practical ways to adopt it in your projects without headaches.",
-    "link": "https://medium.com/@pruthimayank/understanding-typescript-404stu"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Feb 22, 2025",
     "title": "Micro-Frontends Explained",
     "category": "Architecture",
     "content": "Break your frontend into smaller, maintainable pieces with micro-frontend architecture for scalable web apps.",
-    "link": "https://medium.com/@pruthimayank/micro-frontends-505vwx"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Feb 10, 2025",
     "title": "Accessibility in Web Design",
     "category": "Design & UI",
     "content": "Inclusive design improves usability for all users. This guide covers practical tips for accessibility in modern web apps.",
-    "link": "https://medium.com/@pruthimayank/accessibility-web-design-606yz"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Jan 28, 2025",
     "title": "Serverless Functions with Next.js",
     "category": "DevOps",
     "content": "Leverage serverless functions in Next.js to handle backend logic efficiently without managing servers.",
-    "link": "https://medium.com/@pruthimayank/serverless-nextjs-707abc"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Jan 15, 2025",
     "title": "GraphQL for Modern Apps",
     "category": "API",
     "content": "GraphQL simplifies data fetching. Learn to integrate it with React and Next.js for a cleaner frontend experience.",
-    "link": "https://medium.com/@pruthimayank/graphql-modern-apps-808def"
+    "link": "https://medium.com/@pruthimayank/"
   },
   {
     "date": "Dec 30, 2024",
     "title": "Progressive Web Apps (PWA)",
     "category": "Web Trends",
     "content": "PWAs combine web and mobile experiences. Discover strategies to make your web apps installable and offline-ready.",
-    "link": "https://medium.com/@pruthimayank/pwa-guide-909ghi"
+    "link": "https://medium.com/@pruthimayank/"
   }
 ]

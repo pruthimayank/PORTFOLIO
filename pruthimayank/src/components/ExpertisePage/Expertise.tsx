@@ -21,20 +21,24 @@ export default function Expertise() {
 
   useEffect(() => {
     const items: CombinedItem[] = [
-      ...expertiseImages.map((src: string) => ({ type: "image", src })),
-      ...(servicesData as Service[]).map((service) => ({
-        type: "service",
-        service,
-      })),
+      ...expertiseImages.map(
+        (src: string): CombinedItem => ({ type: "image", src })
+      ),
+      ...(servicesData as Service[]).map(
+        (service): CombinedItem => ({ type: "service", service })
+      ),
     ];
 
+    // Shuffle on client
     const shuffled = [...items].sort(() => Math.random() - 0.5);
     setCombinedItems(shuffled);
   }, []);
 
   const heights = [180, 220, 260];
+
   return (
     <section className="px-6 md:px-10 py-16 bg-black text-white transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+      {/* Header */}
       <div className="text-center flex flex-col-reverse md:flex-row items-center md:items-end justify-between mb-4 border-b border-gray-700 pb-2">
         <h1 className="text-white text-5xl md:text-6xl">
           EXPERTISE <br className="block md:hidden" />{" "}
@@ -51,13 +55,14 @@ export default function Expertise() {
         </button>
       </div>
 
+      {/* Grid */}
       {combinedItems.length === 0 ? (
         <p className="text-center text-gray-500">Coding...</p>
       ) : (
         <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
           {combinedItems.map((item, i) => {
             if (item.type === "image") {
-              const height = heights[i % heights.length]; // deterministic height
+              const height = heights[i % heights.length];
               return (
                 <div
                   key={`img-${i}`}
@@ -68,7 +73,7 @@ export default function Expertise() {
                     src={item.src}
                     alt={`Expertise ${i}`}
                     fill
-                    priority={i === 0} // only first is LCP
+                    priority={i === 0}
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover"
                   />

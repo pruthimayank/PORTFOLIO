@@ -3,32 +3,32 @@
     "role": "Frontend Web Developer | Full Time",
     "company": "White Light IT Solutions LLC : Dubai UAE",
     "period": "Apr 2025 - Present",
-    "description": "Gained practical experience building responsive, high-performance fintech application, turning Figma designs into interactive interfaces using HTML, JavaScript, Bootstrap, and Tailwind. Implemented API integrations with backend systems built on Django, Python, and REST APIs, working with microservices for scalable functionality. Did some frontend deployments and updates on AWS. Also, collaborated with the team to uphold UI/UX standards and deliver quality features for international clients. Gained hands-on experience with financial systems and payment workflows",
-    "tech": ["Django", "Python", "REST APIs", "HTML", "JavaScript", "Bootstrap", "Tailwind", "Microservices", "AWS", "Nginx", "Gunicorn", "Figma"],
+    "description": "Worked on responsive payment gateway, converting Figma designs into interactive interfaces while maintaining UI/UX standards. Integrated payment gateway APIs and financial workflows with backend systems, ensuring secure and scalable functionality. Supported frontend deployments on AWS and collaborated with the team to deliver international fintech features.",
+    "tech": ["JavaScript", "CSS", "Bootstrap", "Tailwind", "Django", "Python", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
     "companyUrl": "https://www.lightswhite.com/"
   },
   {
-    "role": "Software Developer | Freelance",
+    "role": "Full Stack Web Developer | Freelance",
     "company": "Valueonshore Advisory Services Pvt Ltd : Delhi, India",
     "period": "Nov 2024 – March 2025",
-    "description": "Designed and developed a comprehensive business valuation platform, performing calculations for cash flows, depreciation, working capital, and projected revenues based on historical data. Built an interactive and responsive dashboard using HTML, CSS, Bootstrap, and Tailwind, enabling clients to visualize key metrics, onboarding status, and financial insights. Implemented server-side functionality with Python and Django, handling API integrations, database operations with PostgreSQL, and secure data processing. Managed AWS deployments, ensuring smooth, reliable access and optimized performance. Generated detailed performance and projection reports covering current and five-year forecasts, combining analytical logic with frontend clarity for actionable client insights.",
-    "tech": ["HTML", "CSS", "Bootstrap", "Tailwind", "Python", "Django", "PostgreSQL", "AWS"],
+    "description": "Built a valuation model to predict business growth, improving financial forecasting accuracy by 55%. Developed a report generation feature, automating annual financial reporting and saving 40% of manual effort. Used Django, HTML, and REST APIs to enhance system scalability and improve performance by 25%.",
+    "tech": ["JavaScript", "Django", "Python", "PostgreSQL", "REST APIs", "AWS", "CSS"],
     "companyUrl": "https://www.valueonshore.com/"
   },
   {
     "role": "Frontend Web Developer | Full Time",
     "company": "ASJ Commerce Private Limited : Delhi, India",
     "period": "Jun 2024 – Apr 2025",
-    "description": " Contributed to responsive fintech payment gateway pages, converting Figma designs into user-friendly interfaces using HTML, JavaScript, Bootstrap, and Tailwind. Ensured consistent UI/UX standards across all pages and collaborated with the team to streamline workflows and maintain design fidelity. Integrated frontend components with backend systems built on Django, Python, and REST APIs, delivering reliable and maintainable features.",
-    "tech": ["HTML", "JavaScript", "Bootstrap", "Tailwind", "Django", "Python", "REST APIs", "Figma"],
+    "description": "Integrated and managed APIs to optimize functionality for payment gateway and financial tools. Collaborated closely with backend developers to implement full-stack solutions and ensure smooth data flow between front-end and back-end systems. Designed and developed payment gateway solutions for multiple white-label clients.",
+    "tech": ["JavaScript", "CSS", "Bootstrap", "Django", "Python", "PostgreSQL", "REST APIs", "API Integration"],
     "companyUrl": "https://www.asjmedia.in/"
   },
   {
     "role": "Frontend Web Developer | Intern",
     "company": "ASJ Commerce Private Limited : Delhi, India",
     "period": "Mar 2024 – May 2024",
-    "description": "Converted Figma designs into responsive and interactive web pages, ensuring pixel-perfect fidelity across different screens and browsers. Utilized media queries, CSS, and frontend coding skills to achieve consistent layouts and client-side precision. Focused on frontend development using HTML, JavaScript, Bootstrap, and Tailwind.",
-    "tech": ["HTML", "JavaScript", "Bootstrap", "Figma", "CSS", "UI/UX"],
+    "description": "Developed and maintained responsive web pages and applications, ensuring seamless user experiences across multiple devices.",
+    "tech": ["JavaScript", "CSS", "Bootstrap"],
     "companyUrl": "https://www.asjmedia.in/"
   }
 ]

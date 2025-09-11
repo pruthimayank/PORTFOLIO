@@ -6,11 +6,12 @@ import CTA from "@/components/CTA";
 
 import type { Metadata } from "next";
 export const metadata: Metadata = {
+  metadataBase: new URL("https://pruthimayank.vercel.app"),
   title: "Mayank Pruthi",
   description:
     "I build ideas into products, crafting responsive and high-performance web applications. Passionate about turning concepts into fully functional solutions, with a focus on clean design, intuitive user experiences, and impactful results.",
   keywords: [
-    "Mayank Pruthi", "NextJS", "RaactJS", "Full Stack Developer", "UI/UX",
+    "Mayank Pruthi", "NextJS", "ReactJS", "Full Stack Developer", "UI/UX",
     "Web Developer", "Web Design", "Frontend Developer", "Portfolio", "Web Applications",
   ],
   authors: [{ name: "Mayank Pruthi" }],
@@ -22,8 +23,17 @@ export const metadata: Metadata = {
     url: "https://pruthimayank.vercel.app/",
     siteName: "Mayank Pruthi",
     type: "website",
+    images: [
+      {
+        url: "/aboutImg/me.jpeg",
+        width: 1200,
+        height: 650,
+        alt: "Mayank Pruthi",
+      },
+    ],
   },
 };
+
 
 export default function RootLayout({
   children,

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
       {
         url: "/aboutImg/me.jpeg",
         width: 1200,
-        height: 650,
+        height: 630,
         alt: "Mayank Pruthi",
       },
     ],

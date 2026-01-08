@@ -1,10 +1,18 @@
 [
   {
-    "role": "Frontend Web Developer | Full Time",
+    "role": "Full Stack Web Developer | Freelance",
+    "company": "CommHawk : Delhi, India",
+    "period": "December 2025 - Present",
+    "description": "Built fast, SEO-optimized, and responsive static business portfolio websites using Next.js, leveraging reusable UI components and modern layouts to effectively showcase business services, projects, and brand identity.",
+    "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
+    "companyUrl": "https://www.commhawk.in/"
+  },
+  {
+    "role": "Full Stack Web Developer | Full Time",
     "company": "White Light IT Solutions LLC : Dubai UAE",
     "period": "Apr 2025 - Present",
     "description": "Worked on responsive payment gateway, converting Figma designs into interactive interfaces while maintaining UI/UX standards. Integrated payment gateway APIs and financial workflows with backend systems, ensuring secure and scalable functionality. Supported frontend deployments on AWS and collaborated with the team to deliver international fintech features.",
-    "tech": ["JavaScript", "CSS", "Bootstrap", "Tailwind", "Django", "Python", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
+    "tech": ["JavaScript", "CSS", "Bootstrap", "Django", "Python", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
     "companyUrl": "https://www.lightswhite.com/"
   },
   {
@@ -12,7 +20,7 @@
     "company": "Valueonshore Advisory Services Pvt Ltd : Delhi, India",
     "period": "Nov 2024 – March 2025",
     "description": "Built a valuation model to predict business growth, improving financial forecasting accuracy by 55%. Developed a report generation feature, automating annual financial reporting and saving 40% of manual effort. Used Django, HTML, and REST APIs to enhance system scalability and improve performance by 25%.",
-    "tech": ["JavaScript", "Django", "Python", "PostgreSQL", "REST APIs", "AWS", "CSS"],
+    "tech": ["ReactJS", "JavaScript", "Django", "Python", "PostgreSQL", "REST APIs", "AWS", "CSS"],
     "companyUrl": "https://www.valueonshore.com/"
   },
   {

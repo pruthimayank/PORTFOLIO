@@ -75,7 +75,7 @@ export default function Connect() {
   }, [username]);
 
   return (
-    <section className="mt-5 px-6 md:px-12 pt-12 bg-black text-white relative text-center transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="mt-5 md:px-10 pt-12 bg-black text-white relative text-center transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       {/* Section Tag */}
       <button className="mb-4 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">
         <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">

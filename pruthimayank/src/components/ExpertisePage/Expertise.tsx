@@ -37,7 +37,7 @@ export default function Expertise() {
   const heights = [180, 220, 260];
 
   return (
-    <section className="px-6 md:px-10 py-16 bg-black text-white transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="md:px-2 py-16 bg-black text-white transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       {/* Header */}
       <div className="text-center flex flex-col-reverse md:flex-row items-center md:items-end justify-between mb-4 border-b border-gray-700 pb-2">
         <h1 className="text-white text-5xl md:text-6xl">

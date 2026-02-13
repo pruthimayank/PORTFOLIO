@@ -28,7 +28,7 @@ export default function Work() {
   };
 
   return (
-    <section className="px-6 md:px-10 -mt-5 select-none transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="md:px-2 -mt-5 select-none transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <div
         ref={scrollRef}
         className="overflow-x-hidden relative cursor-grab active:cursor-grabbing select-none"

@@ -24,7 +24,7 @@ export default function Thoughts() {
   const emptyCards = Array.from({ length: emptyCardsCount === gridCols ? 0 : emptyCardsCount });
 
   return (
-    <section className="mt-12 px-6 md:px-10 bg-black text-gray-200 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="mt-12 md:px-2 bg-black text-gray-200 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       {/* Newspaper Header */}
       <p className="text-center text-sm text-gray-500 mb-2 uppercase tracking-widest">
         Tech • Code • Insights

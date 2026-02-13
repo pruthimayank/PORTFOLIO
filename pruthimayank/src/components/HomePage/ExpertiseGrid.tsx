@@ -11,7 +11,7 @@ export default function ExpertiseGrid() {
 
   return (
     <section className="text-center mt-0 md:-mt-10 lg:-mt-25 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-        <div className="px-6 md:px-12">
+        <div className="px-4 md:px-2">
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {splitIntoColumns(expertise, 4).map((col, colIndex) => (
                 <div

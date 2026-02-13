@@ -12,7 +12,7 @@ type Testimonial = {
 
 export default function TestimonialsSection() {
   return (
-    <section className="px-4 md:px-10 py-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="md:px-2 py-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
 
         <div className="text-center flex flex-col-reverse md:flex-row items-center md:items-end justify-between mb-4">
             <span className="text-gray-400 text-3xl md:text-4xl">Generously sprinkled praise</span>

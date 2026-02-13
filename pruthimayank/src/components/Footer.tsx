@@ -20,11 +20,11 @@ export default function Footer() {
       </div>
 
       {/* Social Icons Row */}
-      <div className="flex flex-wrap items-center justify-center gap-8 sm:gap-16 mb-10">
+      <div className="flex flex-wrap items-center justify-center gap-4 md:gap-16 mb-10">
         <Link
           href={linkedinURL}
           target="_blank"
-          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white"
+          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white text-sm md:text-xl"
         >
           <FaLinkedin className="text-2xl" />
           LINKEDIN
@@ -33,7 +33,7 @@ export default function Footer() {
         <Link
           href={githubURL}
           target="_blank"
-          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white"
+          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white text-sm md:text-xl"
         >
           <FaGithub className="text-2xl" />
           GITHUB
@@ -42,7 +42,7 @@ export default function Footer() {
         <Link
           href={mediumURL}
           target="_blank"
-          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white"
+          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white text-sm md:text-xl"
         >
           <FaMedium className="text-2xl" />
           MEDIUM
@@ -51,7 +51,7 @@ export default function Footer() {
         <Link
           href={instagramURL}
           target="_blank"
-          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white"
+          className="flex flex-col items-center gap-2 text-gray-400 hover:text-white text-sm md:text-xl"
         >
           <FaInstagram className="text-2xl" />
           INSTAGRAM

@@ -4,7 +4,7 @@ import skills from "@/assets/json/skills.json";
 
 export default function About() {
   return (
-    <section className="pt-20 pb-5 px-6 md:px-10 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="pt-20 pb-5 md:px-2 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
       <div className="flex flex-col lg:flex-row items-stretch gap-8">
         {/* Image */}
         <div className="flex-1 flex justify-center lg:justify-start">

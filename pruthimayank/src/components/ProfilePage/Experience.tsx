@@ -9,18 +9,19 @@ type Experience = {
   description: string;
   tech: string[];
   companyUrl?: string;
+  logo?: string;
 };
 
 export default function ExperienceSection() {
   return (
-    <section className="px-4 md:px-10 py-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+    <section className="md:px-2 py-4 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
 
       <div className="text-center md:text-left">
         <button className="my-4 inline-flex items-center gap-2 bg-black text-white px-4 py-1 rounded-full border border-gray-700">
           <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">
             <span className="w-2 h-2 bg-white rounded-full"></span>
           </span>
-          Experience
+          9 to 5
         </button>
       </div>
 
@@ -47,8 +48,17 @@ export default function ExperienceSection() {
                   </span>
                 ))}
               </div>
+              
+              <br className="md:hidden" /><br className="md:hidden" />
 
-              {/* Company UR */}
+              {item.logo && (
+                <img
+                  src={item.logo}
+                  alt={item.company}
+                  className="absolute bottom-8 right-3 w-auto h-10 object-cover"
+                />
+              )}
+              {/* Company URL */}
               {item.companyUrl && (
                 <a
                   href={item.companyUrl}
@@ -63,6 +73,7 @@ export default function ExperienceSection() {
           </div>
         ))}
       </div>
+
     </section>
   );
 }

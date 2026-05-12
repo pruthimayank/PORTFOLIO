@@ -3,7 +3,7 @@
       "logo": "/freelanceImg/tripnroll.png",
       "role": "Full Stack Web Developer | Freelance",
       "company": "Trip N Roll Travel : Malviya Nager, Delhi, India",
-      "period": "February 2026 - Present",
+      "period": "February 2026 - May 2026",
       "description": "Developed a flight booking platform that features a complete booking management system with a custom wallet integration that handles payments, credit limits, refunds, and transaction history.",
       "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "API Integration", "Hostinger", "VPS", "Nginx", "Gunicorn"],
       "companyUrl": "https://www.tripnrolltravel.com/"

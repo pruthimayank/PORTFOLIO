@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import expertise from "@/assets/json/expertise.json";
+import expertise from "@/assets/json/expertise1.json";
 
 export default function ExpertiseGrid() {
   // Utility to split into N columns

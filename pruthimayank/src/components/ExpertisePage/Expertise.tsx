@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import servicesData from "@/assets/json/services.json";
-import expertiseImages from "@/assets/json/expertise.json";
+import expertiseImages from "@/assets/json/expertise2.json";
 import * as FaIcons from "react-icons/fa";
 
 type Service = {

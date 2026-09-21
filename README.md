@@ -1,2 +1,2 @@
 # Mayank Pruthi
-Portfolio : Mayank Pruthi 
+Portfolio

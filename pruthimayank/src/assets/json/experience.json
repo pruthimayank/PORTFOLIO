@@ -1,9 +1,18 @@
 [
   {
+    "logo": "/experienceImg/bliss.svg",
+    "role": "Software Developer 3 | Full Time",
+    "company": "Bliss Technology LLC : Business Bay, Dubai, UAE",
+    "period": "Dec 2026 - Present",
+    "description": "Leading end-to-end development of a fintech cross-border payments platform using Next.js, React, TypeScript, Python, and Django. Building multi-currency e-money accounts, virtual IBANs, card processing, and crypto on-ramp/off-ramp features with real-time FX rates, transaction tracking, and KYC and fraud checks. Designing RESTful APIs for B2B and platform integrations, PostgreSQL schemas, and secure AWS deployments with CI/CD, while mentoring developers through code reviews in an Agile team.",
+    "tech": ["NextJS", "TypeScript", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "API Integration", "System Design", "AWS", "CI/CD", "Nginx", "Gunicorn"],
+    "companyUrl": "https://www.blisspay.org/"
+  },
+  {
     "logo": "/experienceImg/whitelight.jpeg",
-    "role": "Full Stack Web Developer | Full Time",
+    "role": "Software Developer | Full Time",
     "company": "White Light IT Solutions LLC : Business Bay, Dubai, UAE",
-    "period": "Apr 2025 - Present",
+    "period": "Apr 2025 - Nov 2026",
     "description": "Worked on responsive payment gateway, converting Figma designs into interactive interfaces while maintaining UI/UX standards. Integrated payment gateway APIs and financial workflows with backend systems, ensuring secure and scalable functionality. Supported frontend deployments on AWS and collaborated with the team to deliver international fintech features.",
     "tech": ["JavaScript", "CSS", "Bootstrap", "Django", "Python", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
     "companyUrl": "https://www.lightswhite.com/"

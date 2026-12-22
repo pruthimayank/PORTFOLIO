@@ -125,28 +125,46 @@ export default function Connect() {
         </a>
       </div>
 
-      {/* GitHub Stats */}
-      {stats.public_repos !== undefined && (
-        <div className="my-8 cursor-default flex flex-col items-center text-center transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
-          <FaGithub className="text-2xl" />
-          {userInfo.name && (
-            <Link
-              href={githubProfile}
-              target="_blank"
-              className="text-white hover:text-gray-400 transition"
-            >
-              <p className="font-semibold text-lg">{userInfo.name}</p>
-            </Link>
-          )}
+      {/* GitHub Profile + Stats */}
+      <div className="my-8 cursor-default flex flex-col sm:flex-row items-center justify-center gap-5 transition-all duration-1000 opacity-100 scale-100 animate-zoom-in">
+        <Link
+          href={githubProfile}
+          target="_blank"
+          className="relative shrink-0 group"
+          aria-label="GitHub profile"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`https://github.com/${username}.png?size=200`}
+            alt={userInfo.name || username}
+            width={96}
+            height={96}
+            className="w-24 h-24 rounded-full border-2 border-gray-700 object-cover grayscale group-hover:grayscale-0 group-hover:border-white transition duration-300"
+          />
+          <span className="absolute -bottom-1 -right-1 bg-black rounded-full p-1 border border-gray-700">
+            <FaGithub className="text-lg" />
+          </span>
+        </Link>
+
+        <div className="flex flex-col items-center sm:items-start text-center sm:text-left">
+          <Link
+            href={githubProfile}
+            target="_blank"
+            className="text-white hover:text-gray-400 transition"
+          >
+            <p className="font-semibold text-lg">{userInfo.name || `@${username}`}</p>
+          </Link>
           {userInfo.bio && (
             <p className="text-gray-400 text-sm mb-2">{userInfo.bio}</p>
           )}
-          <p className="text-gray-400 text-sm">
-            {stats.public_repos} repositories • {stats.followers} followers •{" "}
-            {stats.following} following
-          </p>
+          {stats.public_repos !== undefined && (
+            <p className="text-gray-400 text-sm">
+              {stats.public_repos} repositories • {stats.followers} followers •{" "}
+              {stats.following} following
+            </p>
+          )}
         </div>
-      )}
+      </div>
 
       {/* GitHub + Medium Section */}
       <div className="flex flex-col-reverse md:flex-row items-center justify-center gap-8">

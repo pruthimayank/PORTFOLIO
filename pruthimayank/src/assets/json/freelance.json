@@ -1,16 +1,47 @@
 [
     {
-      "logo": "/freelanceImg/tripnroll.png",
-      "role": "Full Stack Web Developer | Freelance",
-      "company": "Trip n Roll Travel : Malviya Nager, Delhi, India",
+      "logo": "/freelanceImg/befin.png",
+      "company": "BeFin Technologies Pvt Ltd : India",
+      "color": "#00a2ff",
+      "period": "December 2026 - Present",
+      "description": "Building BeFin, an India-first fintech platform for financial education, digital payments, money management, and AI-powered guidance. Developing customer web and mobile experiences with budgets, savings goals, youth and guardian accounts, rewards, and financial literacy courses, backed by a NestJS API layer with role-based SSO, audit logging, idempotent payment flows, and an operations dashboard for onboarding, KYC status, and support.",
+      "tech": ["NestJS", "Node.js", "PostgreSQL", "REST APIs", "Keycloak", "OAuth / SSO", "Android", "AI Assistant", "Docker", "Nginx", "Fintech"],
+      "companyUrl": "https://thebefin.com/"
+    },
+    {
+      "logo": "/freelanceImg/conssor.png",
+      "company": "CONSSOR : Ankara, Türkiye",
+      "period": "December 2026 - Present",
+      "description": "Building an AI-powered consulting platform end to end, including a CRM and web app with role-based consultant and client workspaces. Developing engagement tracking, deliverables with review and approval workflows, task, meeting, and expert network management, time and billing, and an LLM-powered AI assistant with research, analysis, document, and strategy agents. Implementing Google and Microsoft SSO, KPI dashboards, and real-time notifications.",
+      "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "AI Agents", "LLM Integration", "OAuth / SSO", "CRM", "Dashboards"],
+      "companyUrl": "https://conssor.com/"
+    },
+    {
+      "logo": "/freelanceImg/atomcapitol.png",
+      "company": "Atom Capitol Ventures Pvt Ltd : Noida, Uttar Pradesh, India",
+      "period": "November 2026 - December 2026",
+      "description": "Built a real estate CRM and property management application for a land developer with plotted projects in Dholera, Gujarat and Ramnagar, Uttarakhand. Developed modules for plot inventory, customer and lead management, bookings, milestone-based payment plans, and KYC verification, with dashboards to track sales, collections, and payment status end to end.",
+      "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "CRM", "Dashboards"],
+      "companyUrl": "https://atomcapitol.com/"
+    },
+    {
+      "logo": "/freelanceImg/tmfs.png",
+      "company": "Time Machine Financial Services (TMFS) : Dubai, UAE",
+      "period": "October 2026 - November 2026",
+      "description": "Built a fast, SEO-optimized, and responsive corporate website for a UAE business setup and financial services firm using Next.js and Tailwind CSS. Developed dozens of service pages covering mainland, free zone, and offshore company formation, banking, corporate tax, VAT, and AML compliance, with mega-menu navigation, an insights section, and lead-capture contact and WhatsApp flows.",
+      "tech": ["NextJS", "ReactJS", "Tailwind CSS", "SEO", "Responsive Design", "UI/UX"],
+      "companyUrl": "https://tmfs.ae/"
+    },
+    {
+      "logo": "/freelanceImg/mrflyb2b.jpg",
+      "company": "MrFlyB2B : Delhi, India",
       "period": "February 2026 - May 2026",
-      "description": "Developed a flight booking platform that features a complete booking management system with a custom wallet integration that handles payments, credit limits, refunds, and transaction history.",
+      "description": "Developed a B2B flight booking platform for travel agents to search, book, and manage client travel, featuring a complete booking management system and a custom agent wallet that handles payments, credit limits, refunds, and transaction history.",
       "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "API Integration", "Hostinger", "VPS", "Nginx", "Gunicorn"],
-      "companyUrl": "https://www.tripnrolltravel.com/"
+      "companyUrl": "https://mrflyb2b.com/"
     },
     {
       "logo": "/freelanceImg/commhawk.png",
-      "role": "Full Stack Web Developer | Freelance",
       "company": "CommHawk : Delhi, India",
       "period": "December 2025 - January 2026",
       "description": "Built fast, SEO-optimized, and responsive static business portfolio websites using Next.js, leveraging reusable UI components and modern layouts to effectively showcase business services, projects, and brand identity.",
@@ -19,7 +50,6 @@
     },
     {
       "logo": "/freelanceImg/vos.png",
-      "role": "Full Stack Web Developer | Freelance",
       "company": "Valueonshore Advisory Services Pvt Ltd : Gurugram, Haryana, India",
       "period": "Nov 2024 – March 2025",
       "description": "Built a valuation model to predict business growth, improving financial forecasting accuracy by 55%. Developed a report generation feature, automating annual financial reporting and saving 40% of manual effort. Used Django, HTML, and REST APIs to enhance system scalability and improve performance by 25%.",

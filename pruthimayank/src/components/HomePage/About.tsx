@@ -1,6 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
 import skills from "@/assets/json/skills.json";
+import projects from "@/assets/json/projects.json";
+import experience from "@/assets/json/experience.json";
+import freelance from "@/assets/json/freelance.json";
+
+// First professional role (ASJ Commerce internship, Mar 2024).
+const CAREER_START = new Date(2024, 2, 1);
+const YEAR_MS = 365.25 * 24 * 60 * 60 * 1000;
+
+// Rounded down to the nearest half year, e.g. 2.8 years -> "2.5+".
+const yearsOfExperience =
+  Math.floor(((Date.now() - CAREER_START.getTime()) / YEAR_MS) * 2) / 2;
+
+const companyName = (company: string) => company.split(" : ")[0].trim();
+const companiesAndClients = new Set(
+  [...experience, ...freelance].map((item) => companyName(item.company))
+).size;
+
+const stats = [
+  { value: `${yearsOfExperience}+`, label: "Years Experience" },
+  { value: `${projects.length + freelance.length}+`, label: "Products Built" },
+  { value: `${companiesAndClients}+`, label: "Companies & Clients" },
+  { value: `${skills.length}+`, label: "Technologies" },
+];
 
 export default function About() {
   return (
@@ -26,6 +49,18 @@ export default function About() {
           <h1 className="text-white text-6xl md:text-7xl font-semibold">
             MAYANK PRUTHI
           </h1>
+          {/* At a glance */}
+          <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
+            {stats.map((stat) => (
+              <div
+                key={stat.label}
+                className="flex flex-col rounded-md border border-gray-700 bg-black/40 px-3 py-1.5 min-w-[5.5rem]"
+              >
+                <span className="text-white text-base md:text-lg font-semibold leading-tight">{stat.value}</span>
+                <span className="text-gray-400 text-[10px] uppercase tracking-wide leading-tight">{stat.label}</span>
+              </div>
+            ))}
+          </div>
           <p className="text-gray-300 text-lg md:text-xl">
             Turning coffee and code into seamless solutions. <br className="hidden lg:block" />
             Where ideas come alive on the web with clean, scalable, and modern code. <br className="hidden lg:block" />
@@ -39,7 +74,6 @@ export default function About() {
                 Let’s Brew Something
             </Link>
           </span>
-
           <div className="flex flex-wrap gap-2 mt-4 justify-center lg:justify-start">
             {skills.map((skill, i) => (
               <span

@@ -3,7 +3,6 @@
 import freelance from "../../assets/json/freelance.json";
 
 type Freelance = {
-  role: string;
   company: string;
   period: string;
   description: string;
@@ -21,20 +20,22 @@ export default function FreelanceSection() {
           <span className="w-4 h-4 border-2 border-white rounded-full flex-shrink-0 flex items-center justify-center">
             <span className="w-2 h-2 bg-white rounded-full"></span>
           </span>
-          5 to 9
+          5 to 9 : Freelance
         </button>
       </div>
 
       <div className="relative ml-2 md:border-l-2 md:border-gray-700">
-        {freelance.map((item: Freelance, index: number) => (
+        {freelance.map((item: Freelance, index: number) => {
+          const [companyName, location] = item.company.split(" : ");
+          return (
           <div key={index} className="mb-10 ml-0 md:ml-6 relative">
             {/* Dot */}
             <div className="hidden md:block md:absolute md:w-4 md:h-4 md:border-2 md:border-white md:rounded-full md:-left-[32px] md:mt-7 md:bg-black"></div>
 
             {/* Full-Width Content */}
             <div className="bg-black/40 rounded-lg py-5 px-5 md:px-8 border border-gray-700 w-full relative">
-              <h3 className="text-white font-semibold text-xl mb-2">{item.role}</h3>
-              <p className="text-gray-200 text-md">{item.company}</p>
+              <h3 className="text-white font-semibold text-xl mb-2">{companyName}</h3>
+              {location && <p className="text-gray-200 text-md">{location}</p>}
               <p className="text-gray-400 text-sm mb-2">{item.period}</p>
               <p className="text-gray-300 text-sm">{item.description}</p>
 
@@ -71,7 +72,8 @@ export default function FreelanceSection() {
               )}
             </div>
           </div>
-        ))}
+          );
+        })}
       </div>
       
     </section>

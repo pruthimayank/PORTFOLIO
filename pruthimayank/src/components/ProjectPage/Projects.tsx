@@ -2,7 +2,18 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import projects from "@/assets/json/projects.json";
+import projectsData from "@/assets/json/projects.json";
+
+type Project = {
+  src: string;
+  title: string;
+  description: string;
+  languages?: string[];
+  live?: string;
+  featured?: boolean;
+};
+
+const projects: Project[] = projectsData;
 
 export default function Projects() {
   return (
@@ -25,17 +36,30 @@ export default function Projects() {
         {projects.map((project, index) => (
           <div
             key={index}
-            className="break-inside-avoid bg-black/40 border border-gray-700 rounded-xl overflow-hidden mb-6"
+            className={`break-inside-avoid bg-black/40 border rounded-xl overflow-hidden mb-6 ${
+              project.featured
+                ? "border-white/70 shadow-[0_0_30px_rgba(255,255,255,0.15)]"
+                : "border-gray-700"
+            }`}
           >
             {/* Image */}
-            <Image
-              src={project.src}
-              alt={project.title}
-              priority
-              width={200}
-              height={200}
-              className="w-full object-cover grayscale hover:grayscale-0 hover:scale-110 transform transition-all duration-300 rounded-xl"
-            />
+            <div className="relative">
+              {project.featured && (
+                <span className="absolute top-3 left-3 z-10 inline-flex items-center gap-1 bg-white text-black text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+                  ★ Featured
+                </span>
+              )}
+              <Image
+                src={project.src}
+                alt={project.title}
+                priority
+                width={200}
+                height={200}
+                className={`w-full object-cover hover:grayscale-0 hover:scale-110 transform transition-all duration-300 rounded-xl ${
+                  project.featured ? "" : "grayscale"
+                }`}
+              />
+            </div>
 
             {/* Content */}
             <div className="p-6 text-left flex flex-col justify-between h-full">
@@ -55,15 +79,17 @@ export default function Projects() {
               )}
             </div>
 
-            <p className="text-end">
-              <Link
-                href={project.github}
-                target="_blank"
-                className="inline-flex items-center gap-1 text-white hover:bg-gray-900 transition py-1 px-4 border border-gray-700 rounded-tl-lg"
-              >
-                Github
-              </Link>
-            </p>
+            {project.live && (
+              <p className="text-end">
+                <Link
+                  href={project.live}
+                  target="_blank"
+                  className="inline-flex items-center gap-1 bg-white text-black hover:bg-gray-200 transition py-1 px-4 border border-white rounded-tl-lg"
+                >
+                  Live Site
+                </Link>
+              </p>
+            )}
           </div>
         ))}
       </div>

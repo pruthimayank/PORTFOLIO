@@ -1,65 +1,64 @@
 [
   {
+    "src": "/projectsImg/kaamlee.webp",
+    "title": "Kaamlee - Map-Based Job Platform",
+    "description": "Job search platform that plots live roles from ATS platforms and B2B partner feeds on one interactive map, refreshed every 15 minutes. Features AI resume matching, ATS-scored tailored CVs, a drag-and-drop application tracker, smart job alerts, and a one-click portfolio builder.",
+    "languages": ["Next.js", "React", "Tailwind", "AI Resume Matching", "Interactive Maps", "ATS Integrations"],
+    "live": "https://kaamlee.in/",
+    "featured": true
+  },
+  {
+    "src": "/projectsImg/cogniva.webp",
+    "title": "Cogniva - AI Consulting Platform",
+    "description": "AI consulting CRM and web app with client and consultant workspaces, engagement tracking, an AI copilot with research and strategy agents, expert reviews, meetings, and KPI dashboards.",
+    "languages": ["Next.js", "React", "Tailwind", "Django", "PostgreSQL", "AI Agents", "LLM APIs"]
+  },
+  {
     "src": "/projectsImg/travelAgency.jpeg",
     "title": "Travel Agency Website",
     "description": "A modern website for travel bookings, destinations, and packages with payment integration.",
-    "languages": ["Next.js", "React", "Node.js", "Tailwind", "Stripe API"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["Next.js", "React", "Node.js", "Tailwind", "Stripe API"]
   },
   {
     "src": "/projectsImg/p2p.webp",
     "title": "P2P Payment App",
     "description": "Peer-to-peer payment platform allowing instant bank-to-bank transfers.",
-    "languages": ["React", "Django", "REST APIs", "Tailwind", "PostgreSQL"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Django", "REST APIs", "Tailwind", "PostgreSQL"]
   },
   {
     "src": "/projectsImg/physio.webp",
     "title": "Physiotherapy Clinic Portal",
     "description": "A clean and modern website for a physiotherapy clinic with service information and appointment booking functionality.",
-    "languages": ["React", "Next.js", "Node.js", "MongoDB", "Tailwind"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Next.js", "Node.js", "MongoDB", "Tailwind"]
   },
   {
     "src": "/projectsImg/lms.png",
     "title": "Attendance Management System",
     "description": "Web app to manage student attendance with reports, notifications, and analytics.",
-    "languages": ["Django", "React", "PostgreSQL", "Tailwind"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["Django", "React", "PostgreSQL", "Tailwind"]
   },
   {
     "src": "/projectsImg/dashboard.jpeg",
     "title": "Custom Analytics Dashboard",
     "description": "Interactive dashboard for business metrics, user analytics, and reporting.",
-    "languages": ["React", "Next.js", "Chart.js", "Tailwind", "Node.js"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Next.js", "Chart.js", "Tailwind", "Node.js"]
   },
   {
     "src": "/projectsImg/dashboard2.png",
     "title": "Global Payments Dashboard",
     "description": "A real-time dashboard for tracking multi-currency transactions and analytics.",
-    "languages": ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Next.js", "TypeScript", "Tailwind", "Node.js"]
   },
   {
     "src": "/projectsImg/portfolio.jpeg",
     "title": "Freelance Portfolio Website",
     "description": "A personal portfolio showcasing projects, skills, and client testimonials.",
-    "languages": ["React", "Next.js", "Tailwind", "TypeScript"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Next.js", "Tailwind", "TypeScript"]
   },  
   {
     "src": "/projectsImg/cryptowallet.jpeg",
     "title": "Crypto Wallet Tracker",
     "description": "Manage multiple cryptocurrency wallets and visualize holdings across currencies.",
-    "languages": ["React", "Next.js", "Web3.js", "Tailwind", "Node.js"],
-    "github": "https://github.com/pruthimayank/"
-  },
-  {
-    "src": "/projectsImg/gistpdf.webp",
-    "title": "GistPDF - PDF Summarizer",
-    "description": "Upload PDFs and get AI-generated summaries of the content in seconds, highlighting key points and insights.",
-    "languages": ["React", "Next.js", "Tailwind", "Node.js", "OpenAI API"],
-    "github": "https://github.com/pruthimayank/"
+    "languages": ["React", "Next.js", "Web3.js", "Tailwind", "Node.js"]
   }
 ]

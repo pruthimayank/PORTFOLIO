@@ -46,7 +46,7 @@
       "period": "December 2025 - January 2026",
       "description": "Built fast, SEO-optimized, and responsive static business portfolio websites using Next.js, leveraging reusable UI components and modern layouts to effectively showcase business services, projects, and brand identity.",
       "tech": ["NextJS", "Tailwind CSS", "Python", "Django", "PostgreSQL", "REST APIs", "API Integration", "AWS", "Nginx", "Gunicorn"],
-      "companyUrl": "https://www.commhawk.in/"
+      "companyUrl": "https://commhawk.in/"
     },
     {
       "logo": "/freelanceImg/vos.png",
@@ -54,7 +54,7 @@
       "period": "Nov 2024 – March 2025",
       "description": "Built a valuation model to predict business growth, improving financial forecasting accuracy by 55%. Developed a report generation feature, automating annual financial reporting and saving 40% of manual effort. Used Django, HTML, and REST APIs to enhance system scalability and improve performance by 25%.",
       "tech": ["ReactJS", "JavaScript", "Django", "Python", "PostgreSQL", "REST APIs", "AWS", "CSS"],
-      "companyUrl": "https://www.valueonshore.com/"
+      "companyUrl": "https://valueonshore.com/"
     }
   ]
   
